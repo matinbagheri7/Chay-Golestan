@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+@font-face {
+  font-family: "font";
+  src: url("../fonts/IRANSansXV-Regular.eot");
+  src: url("../fonts/IRANSansXV-Regular.woff2");
+  src: url("../fonts/IRANSansXV-Regular.ttf");
+  src: url("../fonts/IRANSansXV-Regular.woff");
+}
+start header .header {
+  width: 100%;
+  height: 6.8rem;
+  background-color: #282828;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+}
+.header-center {
+  display: flex;
+  justify-content: right;
+  width: 100%;
+}
+.header-center-left {
+  width: 47.9rem;
+  height: 5rem;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.header-center-left a {
+  display: flex;
+  color: #afb2b4;
+  text-decoration: none;
+  font-size: 15px;
+  font-family: "font";
+  font-weight: 800;
+}
+.line-1 {
+  width: 1px;
+  height: 40%;
+  background-color: #afb2b4;
+  opacity: 0.5;
+}
+.header-center-left a:hover {
+  color: whitesmoke;
+}
+@media (min-width: 300px) {
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 7.1rem;
+    z-index: 1000;
+  }
+
+  .header {
+    background-color: #282828;
+    width: 100%;
+    height: 7.1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+
+  .header-center {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .header-center-top {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 4%;
+  }
+  .header-center-top img {
+    width: 100%;
+    height: 3.7rem;
+    margin-bottom: 50%;
+  }
+
+  .header-center-bottom {
+    width: 100%;
+    height: 35%;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: right;
+  }
+
+  .hamburger {
+    width: 3rem;
+    height: 3rem;
+    position: absolute;
+  }
+  .hamburger img {
+    height: 2rem;
+    width: 82%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 0 -4% 15% 0%;
+  }
+}
