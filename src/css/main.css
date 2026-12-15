@@ -76,6 +76,10 @@
     min-height: 100vh;
     box-sizing: border-box;
     padding-top: 7.1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
   }
 
   .line {
@@ -145,14 +149,14 @@
     background-color: #ff0000;
     width: 65%;
     height: 1px;
-    margin: 4rem 16% 0px 18%;
+    margin-top: 3%;
   }
 
   .hr-3 {
     background-color: #ff0000;
     width: 65%;
     height: 1px;
-    margin: 4rem 0 0 18%;
+    margin-top: 3%;
   }
 
   .info {
