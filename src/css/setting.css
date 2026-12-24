@@ -1,11 +1,19 @@
-@import url(../css/main.css);
 @import url(../css/header.css);
+@import url(../css/main-e.css);
 @import url(../css/footer.css);
+@import url(../css/main-p.css);
+@import 'animate.css';
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+}
+
 
 @font-face {
-  font-family: "font";
-  src: url("../fonts/IRANSansXV-Regular.eot");
-  src: url("../fonts/IRANSansXV-Regular.woff2");
-  src: url("../fonts/IRANSansXV-Regular.ttf");
-  src: url("../fonts/IRANSansXV-Regular.woff");
+    font-family: "font";
+    src: url("../fonts/IRANSansXV-Regular.eot");
+    src: url("../fonts/IRANSansXV-Regular.woff2");
+    src: url("../fonts/IRANSansXV-Regular.woff");
+    src: url("../fonts/IRANSansXV-Regular.ttf");
 }
